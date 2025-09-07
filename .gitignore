@@ -1,8 +1,6 @@
 # Rust build artifacts
-/target/
+**/target/
 /Cargo.lock
-/hello_cargo/target/
-
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
 
