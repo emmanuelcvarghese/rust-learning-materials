@@ -1,0 +1,19 @@
+# Rust build artifacts
+/target/
+/Cargo.lock
+/hello_cargo/target/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
